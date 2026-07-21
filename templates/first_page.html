@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#b0b2ff",
+                    "inverse-on-surface": "#293040",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "surface-variant": "#2e3545",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-fixed": "#311400",
+                    "surface-container-lowest": "#070e1d",
+                    "surface-container": "#191f2f",
+                    "error-container": "#93000a",
+                    "on-primary-fixed-variant": "#004395",
+                    "tertiary": "#ffb786",
+                    "surface-bright": "#323949",
+                    "inverse-primary": "#005ac2",
+                    "surface-dim": "#0c1322",
+                    "inverse-surface": "#dce2f7",
+                    "secondary-fixed": "#e1e0ff",
+                    "surface-container-low": "#141b2b",
+                    "surface": "#0c1322",
+                    "on-secondary-fixed": "#07006c",
+                    "on-primary-fixed": "#001a42",
+                    "background": "#0c1322",
+                    "outline-variant": "#424754",
+                    "outline": "#8c909f",
+                    "on-primary-container": "#00285d",
+                    "on-background": "#dce2f7",
+                    "tertiary-container": "#df7412",
+                    "primary-container": "#4d8eff",
+                    "on-error": "#690005",
+                    "tertiary-fixed": "#ffdcc6",
+                    "primary": "#adc6ff",
+                    "on-primary": "#002e6a",
+                    "error": "#ffb4ab",
+                    "surface-tint": "#adc6ff",
+                    "surface-container-high": "#232a3a",
+                    "secondary-container": "#3131c0",
+                    "on-tertiary-container": "#461f00",
+                    "surface-container-highest": "#2e3545",
+                    "on-surface-variant": "#c2c6d6",
+                    "on-secondary-fixed-variant": "#2f2ebe",
+                    "secondary-fixed-dim": "#c0c1ff",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "primary-fixed-dim": "#adc6ff",
+                    "on-surface": "#dce2f7",
+                    "secondary": "#c0c1ff",
+                    "on-tertiary": "#502400",
+                    "on-secondary": "#1000a9",
+                    "on-error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xl": "3rem",
+                    "gutter": "1.5rem",
+                    "md": "1.5rem",
+                    "margin": "2rem",
+                    "sm": "1rem",
+                    "xs": "0.5rem",
+                    "unit": "4px",
+                    "lg": "2rem"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "h1": ["Inter"],
+                    "h2": ["Inter"],
+                    "h3": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "h1": ["36px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(31, 41, 55, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(55, 65, 81, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-slate-950 border-b border-slate-800 flex justify-between items-center h-16 px-6 w-full">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-blue-500" data-icon="flight_takeoff">flight_takeoff</span>
+<h1 class="text-lg font-bold text-slate-100 tracking-tighter">Wandr</h1>
+</div>
+<div class="flex items-center gap-md">
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-blue-500 hover:bg-slate-800/50 active:scale-95 transition-transform duration-200" href="home_.html">Home</a>
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-slate-400 hover:bg-slate-800/50 active:scale-95 transition-transform duration-200" href="plan_trip.html">Trips</a>
+<a class="font-['Inter'] text-sm font-medium tracking-tight text-slate-400 hover:bg-slate-800/50 active:scale-95 transition-transform duration-200" href="profile.html">Profile</a>
+</nav>
+<div class="w-10 h-10 rounded-full border border-slate-700 overflow-hidden active:scale-95 transition-transform duration-200 cursor-pointer">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a person with a modern, high-end travel aesthetic. The individual is positioned against a soft, dark-toned background with subtle blue rim lighting that matches a premium travel app brand. The overall mood is sophisticated, clean, and reliable, conveying a sense of luxury and digital organization in a dark-mode environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMSa7O2JDzirDp_AFDhkJTp6_eQ7AJmtZg4vYjet2dIhNaDoU_fi0SjDWgupVkLW3w4z0zp464PhG-8osEsC3D5KhwA-9m9N4cUg6o3RagLXaAxSts0PRx2mWxU60Wsd9he0jXLSRWIkxsv2fSipuyKOq4x4oAUk6spE7veXbLpNj-h8NCp_rTvOtKMCMapkiC_C9XMTwcoxeh-OPgr2HGoYZFcWnhcJ6BVOJaoAEPf6rcafqeSsME7cFE-L04t22cVpTf0189Hw"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin max-w-7xl mx-auto">
+<!-- Welcome Section -->
+<section class="mb-xl">
+<p class="font-label-md text-primary mb-unit">Good Morning,</p>
+<h2 class="font-h1 text-on-surface">{{ outputs }}</h2>
+<p class="font-body-md text-outline mt-xs max-w-xl">Welcome back to Wandr. Your next destination is just a few taps away. All your itineraries and budget forecasts are synced across your devices.</p>
+</section>
+<!-- Bento Grid Main Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Plan Trip Card (Primary Action) -->
+<a class="md:col-span-8 group relative overflow-hidden glass-card rounded-xl p-lg flex flex-col justify-between h-[400px] transition-all hover:border-primary/50" href="\plan_trip">
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="explore">explore</span>
+</div>
+<h3 class="font-h2 text-on-surface mb-xs">Plan Trip</h3>
+<p class="font-body-md text-on-surface-variant max-w-sm">Architect your next adventure using our intelligent itinerary builder. Drag and drop flights, stays, and experiences.</p>
+</div>
+<div class="relative z-10 flex items-center gap-xs text-primary font-label-md group-hover:gap-sm transition-all">
+                    START PLANNING <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+<!-- Abstract Visual Element -->
+<div class="absolute top-0 right-0 w-full h-full opacity-20 pointer-events-none group-hover:opacity-40 transition-opacity">
+<img alt="Scenic Travel Plan Background" class="w-full h-full object-cover" data-alt="A cinematic, high-contrast aerial view of a winding desert road during golden hour. The landscape is bathed in warm, orange light with deep blue shadows, creating a sophisticated and adventurous mood. The visual style is minimalist and sharp, emphasizing the geometric lines of the road cutting through the vast natural terrain, perfectly aligning with a premium travel design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsAKEataptc2fAVK2YheEKd92z-tM6upkgepLr25oJv3oUJ0sTpwnJxAAh1J4VOBITEThkHGIWDtvwWQzn7LgvX_I3psr_VggaTdRB3BpPZq-Vc6b3xAgWhCHWi44KZEW2kXhnETQ3QTqHZlT8osmhg9NbmufVfVqM84vSQK8p73SbYT8GnJob81TXSlny1KAOoVA6arH6rFaVgrRime3Zn7pDpJdr8dlp3r7-eg4Somk4_Mt9Rbmcp3lpKs49t_WqmYS7aO7PBg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+</div>
+</a>
+<!-- Suggestions Card -->
+<a class="md:col-span-4 group glass-card rounded-xl p-lg flex flex-col justify-between transition-all hover:bg-surface-container-high border-outline/20" href="">
+<div>
+<div class="w-10 h-10 rounded-lg bg-tertiary/20 flex items-center justify-center mb-md border border-tertiary/30">
+<span class="material-symbols-outlined text-tertiary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-h3 text-on-surface mb-xs">Suggestions</h3>
+<p class="font-label-md text-on-surface-variant">AI-curated destinations based on your travel history and preferences.</p>
+</div>
+<div class="mt-xl flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-surface-container overflow-hidden">
+<img alt="Avatar" data-alt="Close up face of person for profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnzu0qx-uCBQf5wsrL0ILcwIn87FXi1ZHszSq_a36YyyKCsdatT5JWUk66RDK7NI4pLOXoXAzKKtg6ZQNmxTRks1fxe27tAIxQirRLaswA7ayp4KKfEYdoPW0_xxLn1ex5zR0H11jzEPYjETlbDHBvEmy07IbP-Ni-Ifux_xVF0UCbSsfipy1rLdjkYmTDa304PMuK3FrLEqo_LU7hTXctw1a_Pn-ti_UFdcvj9iUWyWF__SHnn_8Xc06oIoYx5OHzoAumXaAc5g"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container overflow-hidden">
+<img alt="Avatar" data-alt="Close up face of person for profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4K6T0kRdotaaoizWlUU3Eatts7xkQx9wTFzgl_RNKPIXPUpk013yfT8DN-IAZlapp17ikHSlhBTcYIDyA5LcjTP0yOx_piPYL_M2f3mYSFzrUAYS67WKiMIcrepiS4qAalpbTlM_qg1K7GgzvcvPURVy6_AL51pOlQSjjBJBniECU2utuheS97CkEkZjZa9X8aHvWhmIYfFqgjpoyW5b5eNeNjLWGIXoNHWpu7za-X7NXUHIQMh-SyWX1DpUDGD3U5wT7YwoE2g"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">
+                        +12
+                    </div>
+</div>
+</a>
+<!-- Budget Card -->
+<a class="md:col-span-4 group glass-card rounded-xl p-lg flex flex-col justify-between transition-all hover:bg-surface-container-high border-outline/20" href="">
+<div class="flex justify-between items-start">
+<div>
+<div class="w-10 h-10 rounded-lg bg-secondary/20 flex items-center justify-center mb-md border border-secondary/30">
+<span class="material-symbols-outlined text-secondary" data-icon="payments">payments</span>
+</div>
+<h3 class="font-h3 text-on-surface mb-xs">Budget</h3>
+<p class="font-label-md text-on-surface-variant">Real-time expense tracking and currency forecasting.</p>
+</div>
+</div>
+<div class="mt-md pt-md border-t border-outline-variant/30">
+<div class="flex justify-between items-end">
+<span class="text-on-surface font-h3">$4,250</span>
+<span class="text-primary font-label-sm">+12% vs last trip</span>
+</div>
+</div>
+</a>
+<!-- Upcoming Trip Preview (Small Secondary Card) -->
+<div class="md:col-span-8 glass-card rounded-xl p-md flex items-center gap-md border-outline/10">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Dubai Trip" class="w-full h-full object-cover" data-alt="A sleek, modern photograph of Dubai's skyline at night, focusing on the architectural details and the bright city lights. The image has a futuristic and luxury feel, with high contrast between the deep night sky and the glowing skyscrapers. This image serves as a visual teaser for a high-end trip destination in a dark-mode travel application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_vzCYpCE01TYHZJeTQ084lIvXN7x_q5NkQEicxGSwhHN86Pgi3IAx4AvJRHgUa1-6Xc99HnfrODrt5vbK4XM6iEn_4BPROOESOWPcHL7pjNTrh4ExAB5_w_BbwHCaSmgRVviteljOlmaFbW9Gbeh4MWSGFfAdExWLAH6aKuquo-RXyulvUwJvjpi9Cj589iFwIypHtYbkeJcueEBjaWBi318Gv8D86ur7YuXLoVL9WjPQ1c1ytj5h1K0eFpgif7hGKYuzL7RsDQ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-unit">
+<span class="font-label-sm text-primary uppercase tracking-widest">Next Adventure</span>
+<span class="text-outline text-xs">In 14 Days</span>
+</div>
+<h4 class="font-body-lg font-bold text-on-surface">Escape to Dubai</h4>
+<p class="font-label-sm text-outline">Flight EK204 • Emirates • Terminal 3</p>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 pb-safe bg-slate-950/95 backdrop-blur-md border-t border-slate-800 flex justify-around items-center h-20 w-full px-4">
+<a class="flex flex-col items-center justify-center text-blue-500 p-2 active:scale-90 transition-all duration-150" href="dashboard.html">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-slate-200 active:scale-90 transition-all duration-150" href="trips.html">
+<span class="material-symbols-outlined" data-icon="travel_explore">travel_explore</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Trips</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-slate-200 active:scale-90 transition-all duration-150" href="profile.html">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+<!-- Simplified Login Protection Redirect (Mock) -->
+<script>
+        // In a real implementation, this logic would check for an actual auth token
+        const isLoggedIn = true; // Placeholder for demo
+        if (!isLoggedIn) {
+            window.location.href = 'login.html';
+        }
+    </script>
+</body></html>
